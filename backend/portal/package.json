@@ -1,0 +1,18 @@
+{
+  "name": "@pet-hospital/portal",
+  "version": "1.0.0",
+  "description": "宠物医院主人门户微服务",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "@pet-hospital/common": "file:../common"
+  },
+  "keywords": ["pet", "hospital", "portal"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@pet-hospital/gateway",
+  "version": "1.0.0",
+  "description": "宠物医院系统 API 网关",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "concurrently -n gateway,appointment,calling,record,billing,portal -c green,blue,yellow,magenta,cyan,red \"node src/server.js\" \"cd ../appointment && node src/server.js\" \"cd ../calling && node src/server.js\" \"cd ../medical-record && node src/server.js\" \"cd ../billing && node src/server.js\" \"cd ../portal && node src/server.js\"",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "http-proxy-middleware": "^3.0.0",
+    "concurrently": "^8.2.2",
+    "@pet-hospital/common": "file:../common"
+  },
+  "keywords": ["pet", "hospital", "gateway"],
+  "author": "",
+  "license": "MIT"
+}

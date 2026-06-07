@@ -1,0 +1,18 @@
+{
+  "name": "@pet-hospital/calling",
+  "version": "1.0.0",
+  "description": "宠物医院候诊叫号微服务",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "@pet-hospital/common": "file:../common"
+  },
+  "keywords": ["pet", "hospital", "calling"],
+  "author": "",
+  "license": "MIT"
+}

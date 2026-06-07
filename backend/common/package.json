@@ -1,0 +1,19 @@
+{
+  "name": "@pet-hospital/common",
+  "version": "1.0.0",
+  "description": "宠物医院系统公共模块",
+  "main": "src/index.js",
+  "scripts": {
+    "init:db": "node scripts/init-db.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.10.3",
+    "dayjs": "^1.11.10",
+    "uuid": "^9.0.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "keywords": ["pet", "hospital", "common"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "pet-hospital-system",
+  "version": "1.0.0",
+  "description": "宠物医院预约与电子病历全栈应用",
+  "private": true,
+  "workspaces": [
+    "backend/*",
+    "frontend/*"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend/common && npm install && cd ../appointment && npm install && cd ../calling && npm install && cd ../medical-record && npm install && cd ../billing && npm install && cd ../portal && npm install && cd ../gateway && npm install",
+    "install:frontend": "cd frontend/admin && npm install && cd ../portal && npm install",
+    "dev:backend": "cd backend/gateway && npm run dev",
+    "dev:admin": "cd frontend/admin && npm run dev",
+    "dev:portal": "cd frontend/portal && npm run dev",
+    "init:db": "cd backend/common && node scripts/init-db.js"
+  },
+  "keywords": ["pet", "hospital", "appointment", "medical-record"],
+  "author": "",
+  "license": "MIT"
+}
